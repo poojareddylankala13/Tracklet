@@ -1,0 +1,54 @@
+Code0 2.3.5 | Local indexer | Selected catalog records
+Initial revision 87c8cc4027a5 | 12 files | 12 symbols | 7 resolved imports | 0 unresolved | 0 detected routes
+Revised version 6cec27a50c59 | 13 files | 14 symbols | 9 resolved imports | 0 unresolved | 4 detected routes
+Columns in edges: source, line, kind, module, resolved file, external flag
+symbols
+validDate function schema.js 4
+validate function schema.js 13
+request function client/api.js 1
+localDay function client/App.jsx 22
+App function client/App.jsx 40
+load function client/App.jsx 50
+reset function client/App.jsx 66
+save function client/App.jsx 71
+Editor function client/Editor.jsx 4
+submit function client/Editor.jsx 12
+createApp function server/app.js 5
+parse function server/app.js 19
+serve function tests/application.test.js 32
+find method tests/application.test.js 48
+edges
+client/App.jsx 17 imports ./Editor client/Editor.jsx 0
+client/App.jsx 18 imports ./api client/api.js 0
+client/App.jsx 19 imports ../schema schema.js 0
+client/App.jsx 20 imports ./style.css client/style.css 0
+client/Editor.jsx 3 imports ../schema.js schema.js 0
+server/app.js 3 imports ../schema.js schema.js 0
+server/index.js 2 imports ./app.js server/app.js 0
+tests/application.test.js 5 imports ../schema.js schema.js 0
+tests/application.test.js 6 imports ../server/app.js server/app.js 0
+routes
+GET /api/applications server/app.js 31 Express/Fastify
+POST /api/applications server/app.js 34 Express/Fastify
+PUT /api/applications/:id server/app.js 39 Express/Fastify
+DELETE /api/applications/:id server/app.js 48 Express/Fastify
+http_calls
+/api/applications client/api.js 4 api file
+/api server/app.js 9 app file
+/api server/app.js 53 app file
+
+Follow-up check 4ac8cb2ef66a | 19 indexed files | 15 symbols | 10 resolved imports | 0 unresolved | 4 routes
+client/Editor.jsx 3 imports ../schema.js schema.js 0
+tests/security.test.js 4 imports ../server/app.js server/app.js 0
+GET /api/applications server/app.js 50 Express/Fastify
+POST /api/applications server/app.js 53 Express/Fastify
+PUT /api/applications/:id server/app.js 58 Express/Fastify
+DELETE /api/applications/:id server/app.js 67 Express/Fastify
+
+Portable release ad96730c7c8f | 25 indexed files | 23 symbols | 12 resolved imports | 0 unresolved | 4 routes
+client/api.js 1 imports ./demo.js client/demo.js 0
+scripts/portable.js 9 imports ../server/app.js server/app.js 0
+GET /api/applications server/app.js 50 Express/Fastify
+POST /api/applications server/app.js 53 Express/Fastify
+PUT /api/applications/:id server/app.js 58 Express/Fastify
+DELETE /api/applications/:id server/app.js 67 Express/Fastify

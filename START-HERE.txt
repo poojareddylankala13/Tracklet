@@ -1,0 +1,18 @@
+TRACKLET  |  QUICK START
+
+Extract the whole ZIP into a new folder. Leave the older project alone.
+
+FULL APP ON WINDOWS
+Double-click START-TRACKLET.cmd and keep the window open.
+Your existing 64-bit Node 20.17.0 can start the launcher.
+On first run, stay online while the launcher fetches Node 24, MongoDB and dependencies.
+If the Microsoft Visual C++ installer appears, complete it.
+Tracklet opens at http://127.0.0.1:3000 after the build and tests pass.
+Use Ctrl+C to stop. Double-click the same file to start again.
+Your local records stay under %LOCALAPPDATA%\Tracklet\database.
+
+INSTANT PREVIEW
+Open DEMO.html in Chrome or Edge. No downloads or server required.
+The sample data and edits in this preview are separate from the MongoDB app.
+
+The README includes screenshots, test results, architecture and developer setup.
